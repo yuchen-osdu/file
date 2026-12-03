@@ -1,5 +1,6 @@
 variables:
   CORE_BUILD_SUBDIR: file-core
+  SONAR_QUALITY_GATE: "required"
 
   # Discover OpenAPI specs via springdoc swagger-config.
   # Do not set CIMPL_OPENAPI_YAML_ROUTE or CIMPL_OPENAPI_SPEC_PATH — those bypass
